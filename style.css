@@ -1,0 +1,18 @@
+:root{--wine:#5b1a2b;--ivory:#fbf6ee;--champagne:#d9c29a;--rose:#c8979a;--brown:#33221d}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;padding:0 16px 110px;background:var(--ivory);color:var(--brown);font:500 19px/1.5 'Cormorant Garamond',Georgia,serif}
+header,main,form#login{max-width:760px;margin:auto}header{text-align:center;padding:40px 0 20px;animation:in 1.2s}
+h1{font-size:clamp(3rem,13vw,5.5rem);color:var(--wine);margin:0;line-height:1}h2,h3{color:var(--wine)}
+section,form,dialog{background:#fffdf9;border:1px solid var(--champagne);border-radius:6px;padding:18px;margin:16px auto;box-shadow:0 8px 24px #33221d12}
+input,select,textarea,button{font:inherit;width:100%;padding:10px;margin:5px 0;border:1px solid var(--rose);border-radius:4px;background:#fff;color:var(--brown)}
+button{background:var(--wine);color:var(--ivory);cursor:pointer}button:disabled{opacity:.4}
+.gallery{columns:2 150px}.gallery figure{margin:0 0 12px;break-inside:avoid}img,iframe,audio{width:100%;border:0;border-radius:4px}
+.sky{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.sky button{border-radius:50%;aspect-ratio:4/5;background:var(--rose);animation:float 3s infinite alternate}.sky button:nth-child(2n){background:var(--wine);animation-delay:-1.5s}
+.pop{animation:pop .3s forwards!important}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.cards button{aspect-ratio:3/4;font-size:2rem;transition:transform .4s}.cards .up{transform:rotateY(180deg);background:var(--champagne)}.cards .up span{display:block;transform:rotateY(180deg)}.cards span{visibility:hidden}.cards .up span{visibility:visible}
+.open{animation:open .8s}dialog{text-align:center;max-width:420px}
+.env{font-size:6rem;background:none;color:var(--wine);border:0}
+#player{position:fixed;bottom:0;left:0;right:0;display:flex;gap:8px;padding:8px;background:var(--brown)}
+#loader{position:fixed;inset:0;display:grid;place-items:center;font-size:5rem;color:var(--wine);background:var(--ivory);z-index:9;animation:float 1s infinite alternate}
+@keyframes in{from{opacity:0;transform:translateY(12px)}}@keyframes float{to{transform:translateY(-10px)}}@keyframes pop{to{transform:scale(1.6);opacity:0}}@keyframes open{from{opacity:0;transform:rotateX(-70deg)}}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-iteration-count:1!important}}
